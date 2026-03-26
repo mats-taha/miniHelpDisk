@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MiniHelpDesk</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+  <div class="logo">MiniHelpDesk</div>
+  <button class="btn logout">Logout</button>
+</header>
+
+<nav class="navbar">
+  <a href="#">Dashboard</a>
+  <a href="#">Tickets</a>
+  <a href="#">New Ticket</a>
+</nav>
+
+<main class="container">
+
+  <section class="card">
+    <h2>Tickets</h2>
+    <div id="ticketList"></div>
+  </section>
+
+  <section class="card">
+    <h2>Create Ticket</h2>
+    <div id="error" class="error"></div>
+
+    <label for="title">Title</label>
+    <input type="text" id="title">
+
+    <label for="description">Description</label>
+    <textarea id="description"></textarea>
+
+    <label for="priority">Priority</label>
+    <select id="priority">
+      <option value="Low">Low</option>
+      <option value="Medium">Medium</option>
+      <option value="High">High</option>
+    </select>
+
+    <button class="btn" id="createBtn">Create Ticket</button>
+  </section>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
